@@ -15,6 +15,7 @@
   --teal-bg:#e1f5ee;  --teal-ln:#1d9e75;  --teal-tx:#085041;
   --coral-bg:#faece7; --coral-ln:#d85a30; --coral-tx:#712b13;
   --pink-bg:#fbeaf0;  --pink-ln:#d4537e;  --pink-tx:#72243e;
+  --amber-bg:#fdf0dc; --amber-ln:#c98a2e; --amber-tx:#6b4310;
   --blue-bg:#e6f1fb;  --blue-ln:#378add;  --blue-tx:#0c447c;
   --gray-bg:#f1efe8;  --gray-ln:#b4b2a9;  --gray-tx:#444441;
 }
@@ -26,6 +27,7 @@
     --teal-bg:#0d4a3a;  --teal-ln:#5dcaa5;  --teal-tx:#9fe1cb;
     --coral-bg:#53200f; --coral-ln:#f0997b; --coral-tx:#f5c4b3;
     --pink-bg:#53182c;  --pink-ln:#ed93b1; --pink-tx:#f4c0d1;
+    --amber-bg:#52380d; --amber-ln:#e0b369; --amber-tx:#f0d9ab;
     --blue-bg:#0b3258;  --blue-ln:#85b7eb; --blue-tx:#b5d4f4;
     --gray-bg:#34332f;  --gray-ln:#5f5e5a; --gray-tx:#d3d1c7;
   }
@@ -43,11 +45,11 @@ h1{font-size:21px;font-weight:600;margin:0 0 4px}
 .chip{font:inherit;font-size:13px;padding:5px 12px;border-radius:999px;cursor:pointer;
   background:var(--card);color:var(--ink2);border:1px solid var(--line2)}
 .chip[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-.stage{position:relative;width:100%;padding-bottom:138%;margin-top:12px;
+.stage{position:relative;width:100%;padding-bottom:132%;margin-top:12px;
   border:3px solid var(--red);border-radius:6px;background:var(--card)}
 .tag{position:absolute;top:-11px;right:8px;background:var(--bg);padding:0 6px;
   font-size:11px;color:var(--red);letter-spacing:.02em}
-.b{position:absolute;border-radius:5px;border:1px solid;padding:4px 3px;overflow:hidden;
+.b{position:absolute;border-radius:5px;border:1px solid;padding:3px 2px;overflow:hidden;
   display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;
   text-align:center;cursor:pointer;font:inherit;transition:filter .12s,opacity .18s}
 .b:hover,.b:focus-visible{filter:brightness(.94);outline:none}
@@ -59,6 +61,7 @@ h1{font-size:21px;font-weight:600;margin:0 0 4px}
 .teal{background:var(--teal-bg);border-color:var(--teal-ln);color:var(--teal-tx)}
 .coral{background:var(--coral-bg);border-color:var(--coral-ln);color:var(--coral-tx)}
 .pink{background:var(--pink-bg);border-color:var(--pink-ln);color:var(--pink-tx)}
+.amber{background:var(--amber-bg);border-color:var(--amber-ln);color:var(--amber-tx)}
 .blue{background:var(--blue-bg);border-color:var(--blue-ln);color:var(--blue-tx)}
 .gray{background:var(--gray-bg);border-color:var(--gray-ln);color:var(--gray-tx);cursor:default}
 .gray:hover{filter:none}
@@ -79,7 +82,7 @@ h1{font-size:21px;font-weight:600;margin:0 0 4px}
 .legend span{display:flex;align-items:center;gap:6px}
 .sw{width:11px;height:11px;border-radius:3px;border:1px solid}
 @media(max-width:560px){
-  .stage{padding-bottom:168%}
+  .stage{padding-bottom:172%}
   .b .nm{font-size:10px}.b .ct{display:none}
 }
 </style>
@@ -87,7 +90,7 @@ h1{font-size:21px;font-weight:600;margin:0 0 4px}
 <body>
 <div class="wrap">
   <h1>91APP 內部二手市集 ‧ 攤位地圖</h1>
-  <p class="meta">10/16（五）12:30–17:30　|　7B 辦公室　|　共 21 攤</p>
+  <p class="meta">10/16（五）12:30–17:30　|　7B 辦公室　|　共 26 攤</p>
   <p class="meta">攤主進場布置 10:00–12:00　|　收攤與場地復原 17:30–18:00</p>
   <p class="meta">單一攤位尺寸約 150 × 150 cm</p>
   <p class="note">攤主不需全程在攤位上，可請同事代顧或與同組輪班。</p>
@@ -105,87 +108,109 @@ h1{font-size:21px;font-weight:600;margin:0 0 4px}
   </div>
 
   <div class="legend">
-    <span><i class="sw" style="background:var(--purple-bg);border-color:var(--purple-ln)"></i>A 區 近入口</span>
-    <span><i class="sw" style="background:var(--teal-bg);border-color:var(--teal-ln)"></i>B 區 靠牆服飾</span>
-    <span><i class="sw" style="background:var(--coral-bg);border-color:var(--coral-ln)"></i>C 區 中島</span>
-    <span><i class="sw" style="background:var(--pink-bg);border-color:var(--pink-ln)"></i>D 區 右側</span>
+    <span><i class="sw" style="background:var(--purple-bg);border-color:var(--purple-ln)"></i>G 綜合生活雜貨 ‧ 8 攤</span>
+    <span><i class="sw" style="background:var(--teal-bg);border-color:var(--teal-ln)"></i>F 服飾配件 ‧ 6 攤</span>
+    <span><i class="sw" style="background:var(--pink-bg);border-color:var(--pink-ln)"></i>M 美妝保養 ‧ 3 攤</span>
+    <span><i class="sw" style="background:var(--coral-bg);border-color:var(--coral-ln)"></i>T 玩具公仔 ‧ 4 攤</span>
+    <span><i class="sw" style="background:var(--amber-bg);border-color:var(--amber-ln)"></i>B 書籍音樂追星 ‧ 5 攤</span>
   </div>
 </div>
 
 <script>
 var B=[
-{id:"A1",c:"purple",n:"陳致豪",e:"Ryan Chen",d:"OD",t:"綜合挖寶",p:[20.4,0.8,18.6,11.3],
+/* ── G 綜合生活雜貨：入口正面橫排 5 攤 + 中島前段 3 攤 ── */
+{id:"G1",c:"purple",n:"陳致豪",e:"Ryan Chen",d:"OD",t:"綜合挖寶",p:[17.3,1,16.3,11],
  g:["服飾配件","書籍文具","3C 電子","居家生活","美妝保養","玩具公仔","運動戶外"],
  q:"逛的是市集，挖的是寶！生活雜物 × 二手服飾 × 包包配件 × 書籍文具 × 玩具。另有水晶手鍊與手作包包。"},
-{id:"A2",c:"purple",n:"吳文琦",e:"Wen Wu",d:"OD",t:"生活選物",p:[39.6,0.8,18.6,11.3],
+{id:"G2",c:"purple",n:"林玉雯",e:"Emily Lin",d:"OD",t:"全品類挖寶",p:[33.6,1,16.3,11],
+ g:["服飾配件","書籍文具","3C 電子","居家生活","美妝保養","玩具公仔","運動戶外"],
+ q:"可愛娃娃、人氣公仔、療癒系小物及各式生活好物，等你來挖寶，把心動好物帶回家！"},
+{id:"G3",c:"purple",n:"吳文琦",e:"Wen Wu",d:"OD",t:"生活選物",p:[49.9,1,16.3,11],
  g:["服飾配件","書籍文具","居家生活","美妝保養","玩具公仔"],
  q:"歡迎來到小女子生活選物雜貨店！這裡藏著好多服飾配件、美妝保養、可愛公仔與居家小點綴，全都是寶藏甜甜價，快來一起挖寶吧！"},
-{id:"A3",c:"purple",n:"莊麗川",e:"Pure Chuang",d:"PBD",t:"服飾 3C 寵物",p:[58.9,0.8,18.6,11.3],
+{id:"G4",c:"purple",n:"莊麗川",e:"Pure Chuang",d:"PBD",t:"生活 3C 寵物",p:[66.2,1,16.3,11],
  g:["服飾配件","3C 電子","居家生活","玩具公仔"],
  q:"邂逅命定好物，點亮生活小確幸，甜甜價帶走私房驚喜。另有寵物用品。"},
-{id:"A4",c:"purple",n:"劉一陞",e:"Allison Liu",d:"OD",t:"童書雜貨",p:[78.2,0.8,20.7,11.3],
- g:["服飾配件","書籍文具","3C 電子","居家生活","玩具公仔"],
- q:"童書雜貨一整袋。"},
-
-{id:"B1",c:"teal",n:"陳裕玲",e:"Lina Chen",d:"FD",t:"服飾",p:[1.1,13.2,18.6,13.2],
- g:["服飾配件"],
- q:"清爽短袖到百搭長袖全都有，多數為全新品！還有全新韓鞋等灰姑娘們來試穿，快來拯救攤主的爆炸衣櫥吧！（請自備購物袋）"},
-{id:"B2",c:"teal",n:"鄭雅文",e:"Sofia Zheng",d:"OD",t:"大衣外套",p:[1.1,27.4,18.6,11.3],
- g:["服飾配件"],
- q:"想要變成庫伊拉嗎？絕對沒有動物毛，但質感好的大衣，讓你冬天超有氣勢！"},
-{id:"B3",c:"teal",n:"楊芝騏",e:"Janet Yang",d:"OD",t:"服飾雜貨",p:[1.1,39.7,18.6,11.3],
+{id:"G5",c:"purple",n:"楊芝騏",e:"Janet Yang",d:"OD",t:"生活雜貨",p:[82.5,1,16.5,11],
  g:["服飾配件","書籍文具","居家生活","美妝保養","玩具公仔"],
  q:"有多可愛就有多可愛。"},
-{id:"B4",c:"teal",n:"彭伊蓮",e:"Ellen Peng",d:"USD",t:"服飾書籍",p:[1.1,52.1,18.6,11.3],
- g:["服飾配件","書籍文具","美妝保養"],
- q:"租屋族實用小物 & 好看服飾出清，快來撿便宜。"},
-
-{id:"C1",c:"coral",n:"王璽喻",e:"Selly Wang",d:"OD",t:"服飾美妝雜貨",p:[34.3,16.8,20,11.3],
- g:["服飾配件","書籍文具","居家生活","美妝保養","玩具公仔","運動戶外"],
- q:"稀奇有趣貨真價實的良品。"},
-{id:"C2",c:"coral",n:"吳敏鈴",e:"Minnie Wu",d:"OD",t:"韓系服飾小物",p:[55.7,16.8,20,11.3],
- g:["服飾配件","居家生活","玩具公仔"],
- q:"讓女孩成為韓劇女主角必備小物。"},
-{id:"C3",c:"coral",n:"劉家溱",e:"Joy Liu",d:"OD",t:"美妝保養",p:[34.3,29.2,20,11.3],
- g:["服飾配件","書籍文具","美妝保養","玩具公仔"],
- q:"精緻人類們的必需品：不局限於外貌、心情與腦袋。"},
-{id:"C4",c:"coral",n:"簡亦秀",e:"yiyi",d:"FSD",t:"玩具公仔",p:[55.7,29.2,20,11.3],
- g:["玩具公仔"],
- q:"還沒想好，先搶位子 XD"},
-{id:"C5",c:"coral",n:"謝采瀅",e:"Annie Hsieh",d:"UPD",t:"3C 居家玩具",p:[34.3,41.6,20,11.3],
- g:["3C 電子","居家生活","玩具公仔"],
- q:"從可愛玩具公仔到實用的居家小物、3C 好物，歡迎來挖寶把喜歡的商品帶回家。"},
-{id:"C6",c:"coral",n:"謝明哲",e:"Pio Hsieh",d:"UPD",t:"日式周邊",p:[55.7,41.6,20,11.3],
- g:["服飾配件","書籍文具","居家生活","玩具公仔"],
- q:"各式周邊、日式雜貨（吉伊卡哇、寶可夢、勇者鬥惡龍）。"},
-{id:"C7",c:"coral",n:"吳雨璇",e:"Luna Wu",d:"OD",t:"公仔全套",p:[34.3,54,20,11.3],
- g:["玩具公仔"],
- q:"公仔全套收集機會。"},
-{id:"C8",c:"coral",n:"舒詩樺",e:"Lily Shu",d:"USD",t:"童裝玩具",p:[55.7,54,20,11.3],
- g:["居家生活","玩具公仔"],
- q:"接棒成長喜悅！二手玩具／童裝限時巡迴。"},
-{id:"C9",c:"coral",n:"許方瑜",e:"Fang Yu Hsu",d:"ABD",t:"服飾書籍居家玩具",p:[43.2,72.1,32.5,11.3],
- g:["服飾配件","書籍文具","居家生活","玩具公仔"],
- q:"二手女裝與雜貨。"},
-
-{id:"D1",c:"pink",n:"張庭大",e:"Jacky Cheung",d:"USD",t:"樂研社周邊",p:[78.6,28.8,20.4,11.3],
- g:["其他"],
- q:"你最特別！！！！！樂研社周邊。"},
-{id:"D2",c:"pink",n:"羅時雍",e:"Saussure Lo",d:"CEOO",t:"綜合出清",p:[78.6,41.6,20.4,11.3],
+{id:"G6",c:"purple",n:"羅時雍",e:"Saussure Lo",d:"CEOO",t:"綜合出清",p:[32,16,18.5,11],
  g:["服飾配件","書籍文具","居家生活","玩具公仔"],
  q:"當初買得有多衝動，今天賣得就有多卑微！過了這村沒這店，歡迎來尋寶。"},
-{id:"D3",c:"pink",n:"胡心穎",e:"Erica Hu",d:"ABD",t:"美妝服飾",p:[78.6,72.1,20.4,11.3],
+{id:"G7",c:"purple",n:"許方瑜",e:"Fang Yu Hsu",d:"ABD",t:"女裝雜貨",p:[51,16,18.5,11],
+ g:["服飾配件","書籍文具","居家生活","玩具公仔"],
+ q:"二手女裝與雜貨。"},
+{id:"G8",c:"purple",n:"徐淨宜",e:"Claire Hsu",d:"USD",t:"綜合",p:[32,28.5,18.5,11],
+ g:["服飾配件","書籍文具","3C 電子","居家生活","美妝保養"],
+ q:"（商品亮點預告待補）"},
+
+/* ── M 美妝保養：中島中段 3 攤 ── */
+{id:"M1",c:"pink",n:"胡心穎",e:"Erica Hu",d:"ABD",t:"美妝服飾",p:[51,28.5,18.5,11],
  g:["服飾配件","美妝保養"],
  q:"狀況極佳的高質感美妝與時髦服飾限時大清倉，百元甜甜價讓你輕鬆無痛大變身！"},
-{id:"D4",c:"pink",n:"徐周楷",e:"Alex Hsu",d:"OD",t:"CD 黑膠唱片",p:[78.6,84.5,20.4,11.3],
+{id:"M2",c:"pink",n:"劉家溱",e:"Joy Liu",d:"OD",t:"美妝保養",p:[32,41,18.5,11],
+ g:["服飾配件","書籍文具","美妝保養","玩具公仔"],
+ q:"精緻人類們的必需品：不局限於外貌、心情與腦袋。"},
+{id:"M3",c:"pink",n:"陳樺萱",e:"Nita Chen",d:"UPD",t:"美妝玩具",p:[51,41,18.5,11],
+ g:["服飾配件","美妝保養","玩具公仔"],
+ q:"神秘魔法屋，想買什麼這邊都有。"},
+
+/* ── T 玩具公仔：中島後段 4 攤 ── */
+{id:"T1",c:"coral",n:"吳雨璇",e:"Luna Wu",d:"OD",t:"公仔全套",p:[32,53.5,18.5,11],
+ g:["玩具公仔"],
+ q:"公仔全套收集機會。"},
+{id:"T2",c:"coral",n:"謝采瀅",e:"Annie Hsieh",d:"UPD",t:"3C 居家玩具",p:[51,53.5,18.5,11],
+ g:["3C 電子","居家生活","玩具公仔"],
+ q:"從可愛玩具公仔到實用的居家小物、3C 好物，歡迎來挖寶把喜歡的商品帶回家。"},
+{id:"T3",c:"coral",n:"徐欣莅",e:"Nozoki Hsu",d:"OD",t:"玩具書籍",p:[32,66,18.5,11],
+ g:["服飾配件","書籍文具","玩具公仔"],
+ q:"依蓋隊a倉庫 ᕙ(˵ ಠ ਊ ಠ ˵)ᕗ"},
+{id:"T4",c:"coral",n:"陳則維",e:"Bill Chen",d:"UPD",t:"玩具運動",p:[51,66,18.5,11],
+ g:["玩具公仔","運動戶外"],
+ q:"小型軍火庫。"},
+
+/* ── F 服飾配件：一整面靠牆掛衣帶 6 攤 ── */
+{id:"F1",c:"teal",n:"陳裕玲",e:"Lina Chen",d:"FD",t:"服飾",p:[80,14,19,11],
+ g:["服飾配件"],
+ q:"清爽短袖到百搭長袖全都有，多數為全新品！還有全新韓鞋等灰姑娘們來試穿，快來拯救攤主的爆炸衣櫥吧！（請自備購物袋）"},
+{id:"F2",c:"teal",n:"李如鳳",e:"Ruby Lee",d:"ABD",t:"日常穿搭",p:[80,26.5,19,11],
+ g:["服飾配件"],
+ q:"精選多款近全新日常穿搭、質感上衣與百搭單品，通通超甜銅板價出清！歡迎來現場挖寶，幫衣櫃無痛換季～"},
+{id:"F3",c:"teal",n:"杜羽蓁",e:"Ellie Tu",d:"OD",t:"女裝童裝",p:[80,39,19,11],
+ g:["服飾配件"],
+ q:"可愛女寶二手服裝、全新未穿的女裝便宜出清～快來撿便宜。"},
+{id:"F4",c:"teal",n:"彭伊蓮",e:"Ellen Peng",d:"USD",t:"服飾小物",p:[80,51.5,19,11],
+ g:["服飾配件","書籍文具","美妝保養"],
+ q:"租屋族實用小物 & 好看服飾出清，快來撿便宜。"},
+{id:"F5",c:"teal",n:"吳敏鈴",e:"Minnie Wu",d:"OD",t:"韓系服飾小物",p:[80,64,19,11],
+ g:["服飾配件","居家生活","玩具公仔"],
+ q:"讓女孩成為韓劇女主角必備小物。"},
+{id:"F6",c:"teal",n:"王璽喻",e:"Selly Wang",d:"OD",t:"服飾雜貨",p:[80,76.5,19,11],
+ g:["服飾配件","書籍文具","居家生活","美妝保養","玩具公仔","運動戶外"],
+ q:"稀奇有趣貨真價實的良品。"},
+
+/* ── B 書籍 ‧ 音樂 ‧ 追星：對側整面 5 攤 ── */
+{id:"B1",c:"amber",n:"劉一陞",e:"Allison Liu",d:"OD",t:"童書雜貨",p:[1,14,19,11],
+ g:["服飾配件","書籍文具","3C 電子","居家生活","玩具公仔"],
+ q:"童書雜貨一整袋。"},
+{id:"B2",c:"amber",n:"樂嘉婷",e:"Lele Le",d:"OD",t:"二手書籍",p:[1,26.5,19,11],
+ g:["書籍文具","居家生活"],
+ q:"二手書籍與一些生活小物出清，歡迎書蟲來逛逛～"},
+{id:"B3",c:"amber",n:"徐揚真",e:"Yangjen",d:"FSD",t:"追星周邊",p:[1,39,19,11],
+ g:["服飾配件","書籍文具","玩具公仔","其他"],
+ q:"出清自己跟追星朋友的周邊、專輯，也有一些不同的小物，歡迎大家來逛逛！"},
+{id:"B4",c:"amber",n:"徐周楷",e:"Alex Hsu",d:"OD",t:"CD 黑膠唱片",p:[1,51.5,19,11],
  g:["其他"],
- q:"全新未拆的音樂收藏，有 CD 及黑膠唱片（部分稀有已停產）。"}
+ q:"全新未拆的音樂收藏，有 CD 及黑膠唱片（部分稀有已停產）。"},
+{id:"B5",c:"amber",n:"張庭大",e:"Jacky Cheung",d:"USD",t:"樂研社周邊",p:[1,64,19,11],
+ g:["其他"],
+ q:"你最特別！！！！！樂研社周邊。"}
 ];
 
 var FIX=[
- {c:"gray",lbl:"入口 / 門　👣 你在這",p:[1.1,0.8,18.6,11.3]},
- {c:"blue",lbl:"陀螺比賽場地",p:[1.1,72.1,30.4,17.1]},
- {c:"gray",lbl:"柱",p:[26.1,55.5,5.4,3.4]}
+ {c:"gray",lbl:"入口 / 門　👣 你在這",p:[1,1,16.3,11]},
+ {c:"blue",lbl:"陀螺比賽場地",p:[1,82.3,68.5,17.2]},
+ {c:"gray",lbl:"柱",p:[33.5,79,4,3.2]}
 ];
 
 var stage=document.getElementById("stage"),tip=document.getElementById("tip"),panel=document.getElementById("panel");
@@ -203,7 +228,7 @@ B.forEach(function(b){
   el.type="button"; el.className="b "+b.c; el.dataset.id=b.id;
   el.style.cssText="left:"+(100-b.p[0]-b.p[2])+"%;top:"+(100-b.p[1]-b.p[3])+"%;width:"+b.p[2]+"%;height:"+b.p[3]+"%";
   el.innerHTML='<span class="no">'+b.id+'</span><span class="nm">'+b.n+'</span><span class="ct">'+b.t+'</span>';
-  el.addEventListener("mouseenter",function(ev){show(b);place(el)});
+  el.addEventListener("mouseenter",function(){show(b);place(el)});
   el.addEventListener("mouseleave",function(){tip.classList.remove("on")});
   el.addEventListener("focus",function(){show(b);place(el)});
   el.addEventListener("blur",function(){tip.classList.remove("on")});
