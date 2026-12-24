@@ -69,6 +69,9 @@ h1{font-size:21px;font-weight:600;margin:0 0 4px}
 .blue{background:var(--blue-bg);border-color:var(--blue-ln);color:var(--blue-tx)}
 .gray{background:var(--gray-bg);border-color:var(--gray-ln);color:var(--gray-tx)}
 .wall{background:var(--wall-bg);border-color:var(--wall-ln);color:var(--wall-tx);z-index:0}
+.aisle{position:absolute;background:var(--wall-bg);color:var(--wall-tx);display:flex;
+  align-items:center;justify-content:center;font-size:11px;letter-spacing:.3em;pointer-events:none}
+.aisle.v{writing-mode:vertical-rl}
 #tip{position:absolute;z-index:9;max-width:260px;background:var(--card);color:var(--ink);
   border:1px solid var(--line2);border-radius:10px;padding:10px 12px;pointer-events:none;
   box-shadow:0 6px 20px rgba(0,0,0,.14);opacity:0;transition:opacity .12s;font-size:13px}
@@ -165,6 +168,14 @@ var FIX=[
 {c:"gray",lbl:"戰鬥陀螺休息室",p:[54.5, 0.5, 42, 14.5]}
 ];
 
+/* 通道：走道空白處，畫在攤位下層 */
+var AISLES=[
+ {d:"h",p:[39,80.8,56.9,6.4]},
+ {d:"v",p:[39,16,5,71.2]},
+ {d:"v",p:[56.2,33.5,7,53.7]},
+ {d:"v",p:[76.3,44.5,7.5,42.7]}
+];
+
 var stage=document.getElementById("stage"),tip=document.getElementById("tip"),
     panel=document.getElementById("panel"),hdr=document.getElementById("hdr"),
     legend=document.getElementById("legend"),zoneEl=document.getElementById("zone");
@@ -183,6 +194,12 @@ function place(el,item){
   el.style.left=item.p[0]+"%"; el.style.top=item.p[1]+"%";
   el.style.width=item.p[2]+"%"; el.style.height=item.p[3]+"%";
 }
+
+AISLES.forEach(function(a){
+  var el=div("aisle "+a.d,"通道");
+  place(el,a);
+  stage.appendChild(el);
+});
 
 FIX.forEach(function(f){
   var el=document.createElement("div");
